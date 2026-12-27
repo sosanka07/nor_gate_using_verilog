@@ -1,0 +1,1 @@
+# nor_gate_using_verilog
